@@ -1,0 +1,26 @@
+# API credentials
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+data/predictions/*
+
+# Model artifacts
+models/*
+
+# Keep directory structure
+!.gitkeep
